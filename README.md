@@ -1,5 +1,5 @@
 
-[![MasterHead](https://images.icon-icons.com/1826/PNG/512/4202098codedevelopergithublogo-115590_115711.png)
+[![MasterHead](https://media.geeksforgeeks.org/wp-content/cdn-uploads/20191120192429/Top-10-Useful-Github-Repos-That-Every-Developer-Should-Follow.png)
 <h1 align="center">Hi 👋, I'm Sema Abdulezizova</h1>
 <h3 align="center">A passionate frontend and mobile developer from Azerbaijan</h3>
 
