@@ -1,5 +1,5 @@
 
-[![MasterHead]https://img.freepik.com/free-vector/laptop-with-program-code-isometric-icon-software-development-programming-applications-dark-neon_39422-971.jpg?semt=ais_hybrid&w=740&q=80
+[![MasterHead](https://images.icon-icons.com/1826/PNG/512/4202098codedevelopergithublogo-115590_115711.png)
 <h1 align="center">Hi 👋, I'm Sema Abdulezizova</h1>
 <h3 align="center">A passionate frontend and mobile developer from Azerbaijan</h3>
 
